@@ -1,4 +1,4 @@
-// Details.js
+
 import React, { useContext, useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { ProductContext } from '../Utils/Context';
